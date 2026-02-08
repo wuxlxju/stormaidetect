@@ -1,0 +1,84 @@
+.dashboard-page {
+  padding: 40px 0;
+  min-height: calc(100vh - 200px);
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.files-list {
+  margin-top: 30px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  background: white;
+  border-radius: 8px;
+}
+
+.empty-state p {
+  font-size: 18px;
+  color: #7f8c8d;
+  margin-bottom: 20px;
+}
+
+.files-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.file-card h3 {
+  margin-bottom: 15px;
+  color: #2c3e50;
+  word-break: break-word;
+}
+
+.file-meta {
+  margin: 15px 0;
+}
+
+.file-meta p {
+  margin: 8px 0;
+  color: #555;
+}
+
+.status {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status-completed {
+  background-color: #d5f4e6;
+  color: #27ae60;
+}
+
+.status-processing {
+  background-color: #fff3cd;
+  color: #f39c12;
+}
+
+.status-failed {
+  background-color: #fadbd8;
+  color: #e74c3c;
+}
+
+@media (max-width: 768px) {
+  .dashboard-header {
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+  }
+  
+  .files-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
